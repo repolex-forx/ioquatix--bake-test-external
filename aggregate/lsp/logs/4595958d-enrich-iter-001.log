@@ -1,0 +1,14 @@
+[2026-04-10T20:18:23Z] === ENRICH ITERATION 1 START | repo=ioquatix/bake-test-external sha=4595958d ===
+[2026-04-10T20:18:23Z] [iter=1] PHASE START: enrich repo=ioquatix/bake-test-external sha=4595958d runlog=/home/runner/work/forx/forx/storage/aggregate/lsp/logs/4595958d-enrich-iter-001.log output=/home/runner/work/forx/forx/storage/aggregate/lsp/4595958d08030c88da8c48aed6fc9c3713efa045.nq.gz
+[2026-04-10T20:18:23Z] [iter=1] Step 1: Loading AST into disk-backed store mem_mb=76 MB
+[2026-04-10T20:18:23Z] [iter=1] AST store loaded triples=3663 load_secs=0 mem_mb=89 MB
+[2026-04-10T20:18:23Z] [iter=1] Step 2: Finding LSP targets mem_mb=89 MB
+[2026-04-10T20:18:23Z] [iter=1] LSP targets found call_sites=60 imports=0 extends=0 implements=0 secs=0
+[2026-04-10T20:18:23Z] [iter=1] Step 2.7: Building position index (one-shot, shared across resolvers) mem_mb=89 MB
+[2026-04-10T20:18:23Z] [iter=1] Position index built positions=252 nodes_with_types=325 secs=0 mem_mb=89 MB
+[2026-04-10T20:18:23Z] [iter=1] Step 3: Starting LSP resolution mem_mb=89 MB already_completed_types=[] already_completed_files=0
+[2026-04-10T20:18:23Z] [iter=1] Resolving target type target_type=call_site count=60
+[2026-04-10T20:18:29Z] [iter=1] Target type resolved target_type=call_site resolved=17 errors=22 secs=6 mem_mb=90 MB
+[2026-04-10T20:18:31Z] [iter=1] Step 5: Writing final enrichment file triples=382
+[2026-04-10T20:18:31Z] [iter=1] Enrichment file written path=/home/runner/work/forx/forx/storage/aggregate/lsp/4595958d08030c88da8c48aed6fc9c3713efa045.nq.gz size_kb=4
+[2026-04-10T20:18:31Z] [iter=1] PHASE END: enrich elapsed_s=8 elapsed_min=0.1 total_triples=382
